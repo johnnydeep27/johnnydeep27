@@ -10,6 +10,16 @@ I build and maintain production WordPress and MODX websites, develop custom CMS 
 
 ## Featured projects
 
+### [GC’s Farmhouse](https://github.com/johnnydeep27/gcs-farmhouse-concept)
+
+An independent hospitality website concept with responsive layouts, a keyboard-accessible photo gallery and AI-generated illustrative photography.
+
+- Built with Astro, TypeScript and Tailwind CSS. Verified with Playwright, axe and Lighthouse.
+- Production CI passed 208 browser tests and Lighthouse quality gates on all ten content routes. Desktop and physical mobile-device checks passed.
+- GitHub Actions deployed the site after verifying all 173 release files against the SHA-256 manifest.
+
+[Live concept](https://johnnydeep27.github.io/gcs-farmhouse-concept/) · [Case study](https://johnnydeep27.github.io/projects/gcs-farmhouse/) · [v1.0.0 release](https://github.com/johnnydeep27/gcs-farmhouse-concept/releases/tag/v1.0.0)
+
 ### [AI Web Development Toolkit](https://github.com/johnnydeep27/ai-web-development-toolkit)
 
 A reusable, versioned toolkit for building maintainable, accessible websites with AI-assisted engineering workflows.
